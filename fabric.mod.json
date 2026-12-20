@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "ryuukiclient",
+  "version": "1.0.0",
+  "name": "RyuukiClient",
+  "description": "Clean Legit + CPvP Utility Client",
+  "authors": ["Ryuuki"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.ryuuki.client.RyuukiClient"]
+  },
+  "mixins": ["ryuukiclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
